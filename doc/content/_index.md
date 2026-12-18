@@ -15,6 +15,13 @@ sequence for those properties that are falsified. To ease processing by
 external tools, Kind 2 can output its results in JSON and XML formats
 (see [JSON / XML Output]({{< relref "/inputs-and-outputs/machine-readable-output" >}})).
 
+{{< callout type="info" >}}
+New to Kind 2? Start with the [Tutorial]({{< relref "/tutorial" >}}), which
+builds and verifies three systems from scratch and assumes no prior knowledge
+of Lustre or of verification. The rest of this page, and the sections that
+follow it, are reference material.
+{{< /callout >}}
+
 By default Kind 2 runs a process for bounded model checking (BMC), two processes
 for k-induction (one for a fixed value of k=2, and other for increasing values of k),
 several processes for invariant generation, a process for IC3QE, and several processes for IC3IA

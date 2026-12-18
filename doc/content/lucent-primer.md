@@ -1,6 +1,6 @@
 ---
 title: "A Lucent Primer"
-weight: 1
+weight: 2
 ---
 This page is a self-contained introduction to Lucent,
 the input language of Kind 2, intended for new users.
@@ -1388,6 +1388,13 @@ See [Contract Check]({{< relref "/advanced-features/contract-check" >}})
 for the remaining options.
 
 ## More Examples
+
+The [Tutorial]({{< relref "/tutorial" >}}) works through a thermostat and
+a list-based message queue, with a third example on asynchronous protocols
+planned. It covers reading counterexamples and strengthening a property
+that is true but not inductive.
+The models themselves are in the `examples/tutorial` directory of the
+repository.
 
 For more examples, see the Kind 2 web application at
 [https://kind.cs.uiowa.edu/app/](https://kind.cs.uiowa.edu/app/).
